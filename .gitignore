@@ -1,0 +1,11 @@
+# Ignore the Python virtual environment (extremely large, must not be uploaded!)
+.venv/
+**pycache**/
+*.pyc
+
+# Ignore local chat history database (keeps your conversations private!)
+chat_history.json
+
+# Ignore local secret configurations (keeps your passwords and API keys off GitHub!)
+.streamlit/secrets.toml
+.streamlit/
