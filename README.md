@@ -11,26 +11,26 @@ This repository houses the frontend interface of a hybrid architecture. The clie
                 
                  
                  ▼ (Accesses Web Interface)
- ┌────────────────────────────────────────────────┐
- │             Streamlit Cloud UI                 │
- │     - Handles styling, layouts, & rendering.   │
- │     - Prompts are passed over secure HTTPS.    │
- └───────────────────────┬────────────────────────┘
+    ┌────────────────────────────────────────────────┐
+    │             Streamlit Cloud UI                 │
+    │     - Handles styling, layouts, & rendering.   │
+    │     - Prompts are passed over secure HTTPS.    │
+    └───────────────────────┬────────────────────────┘
             
                          ▼ (Secure Ngrok Tunnel Link)
- ┌────────────────────────────────────────────────┐
- │             Local Machine Network              │
- │  ┌──────────────────────────────────────────┐  │
- │  │        ngrok Tunnel (Port 3001)          │  │
- │  └────────────────────┬─────────────────────┘  │
- │                       │                        │
- │                       ▼                        │
- │  ┌──────────────────────────────────────────┐  │
- │  │     Dockerized FreeLLMAPI Backend        │  │
- │  │  - Manages API keys, model routing,      │  │
- │  │    and streams LLM generation safely.    │  │
- │  └──────────────────────────────────────────┘  │
- └────────────────────────────────────────────────┘
+    ┌────────────────────────────────────────────────┐
+    │             Local Machine Network              │
+    │  ┌──────────────────────────────────────────┐  │
+    │  │        ngrok Tunnel (Port 3001)          │  │
+    │  └────────────────────┬─────────────────────┘  │
+    │                       │                        │
+    │                       ▼                        │
+    │  ┌──────────────────────────────────────────┐  │
+    │  │     Dockerized FreeLLMAPI Backend        │  │
+    │  │  - Manages API keys, model routing,      │  │
+    │  │    and streams LLM generation safely.    │  │
+    │  └──────────────────────────────────────────┘  │
+    └────────────────────────────────────────────────┘
 
 
 ✨ Features
