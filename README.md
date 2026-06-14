@@ -8,14 +8,15 @@ This repository houses the frontend interface of a hybrid architecture. The clie
 🏗️ Architecture Overview
 
   [ User Device (Phone/Laptop/PC) ]
-                 │
+                
+                 
                  ▼ (Accesses Web Interface)
  ┌────────────────────────────────────────────────┐
  │             Streamlit Cloud UI                 │
  │     - Handles styling, layouts, & rendering.   │
  │     - Prompts are passed over secure HTTPS.    │
  └───────────────────────┬────────────────────────┘
-                         │
+            
                          ▼ (Secure Ngrok Tunnel Link)
  ┌────────────────────────────────────────────────┐
  │             Local Machine Network              │
